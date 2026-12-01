@@ -13,7 +13,6 @@
 - [General’s Cedar Pointe Graphite Pencils](https://generalpencil.com/product/333/)
 - [MONO Drawing Pencil](https://www.tombowusa.com/products/mono-drawing-pencils-1579?variant=42558949883952)
 - [Viking Element 1 Graphite Writing Pencil HB 12 set](https://markersnpens.com/products/viking-element-1-graphite-writing-pencil-hb-12-set?pr_prod_strat=similar&pr_rec_id=91802ce80&pr_rec_pid=9628433023321&pr_ref_pid=9628433088857&pr_request_id=1a43fc72-ea08-4910-89a7-530a8cb56584-1794609629&pr_seq=uniform)
-- 
 
 # Notebooks Etc.
 - [Self-Adhesive Label Holder Card Pockets](https://www.walmart.com/ip/60Pcs-Self-Adhesive-Label-Holder-Card-Pockets-Label-Holder-Clear-Library-Card-Holders-with-Top-Open-for-Index-Cards/1279985390?classType=REGULAR&athbdg=L1600)
